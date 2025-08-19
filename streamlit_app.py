@@ -4,7 +4,7 @@ import streamlit as st
 st.set_page_config(
     page_title="MBTI 학습 유형 진단",
     page_icon="🧠"
-)
+)  
 
 # MBTI 유형별 학습 스타일 설명 데이터
 learning_styles = {
